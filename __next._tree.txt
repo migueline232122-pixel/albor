@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/1uprqqxzkurgy.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_latin_standard_normal-s.p.1rpa4hul3gyzd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/figtree_latin_wght_normal-s.p.08sr_7r2rzxl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"RyPIHpYurNqZIxhVj3zpF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: https://albor.xn--bulul-cva.tech/sitemap.xml
